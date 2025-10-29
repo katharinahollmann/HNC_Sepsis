@@ -208,4 +208,5 @@ sum(
     (patient_summary$has_bact %in% TRUE)
 )
 
+# to do: filter for severe sepsis, sepsis due to ... 
 ###############################################################################
